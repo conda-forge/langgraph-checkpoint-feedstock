@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "4.3.2"
+  version: "4.4.0"
 
 package:
   name: langgraph-checkpoint
@@ -9,10 +9,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/l/langgraph-checkpoint/langgraph_checkpoint-${{ version }}.tar.gz
-  sha256: fcab8468c7e965d7055e2a35c253d73a145624ef4728b150ca7c361f4afca286
+  sha256: 5911b1933bb25a7630a18a9bdfea0b19b9a422b7ba08556b49687002ee39694b
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv
 
